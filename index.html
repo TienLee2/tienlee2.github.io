@@ -13,13 +13,13 @@
 <meta property="og:url" content="https://tienlee2.github.io/">
 <meta property="og:image" content="https://tienlee2.github.io/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/icon.png">
-<link rel="preload" href="font/potta.woff" as="font" type="font/woff" crossorigin>
+<link rel="icon" href="img/icon.png?v=85651f2c">
+<link rel="preload" href="font/potta.woff?v=a232d181" as="font" type="font/woff" crossorigin>
 <style>
 /* Drawn like Tien's icon: ink lines, flat colour, a bit crooked. Change the colours here. */
-@font-face{font-family:Potta;src:url(font/potta.woff) format("woff");font-display:swap}
-@font-face{font-family:BVP;src:url(font/bvp.woff) format("woff");font-display:swap}
-@font-face{font-family:BVP;font-weight:700;src:url(font/bvp-bold.woff) format("woff");font-display:swap}
+@font-face{font-family:Potta;src:url(font/potta.woff?v=a232d181) format("woff");font-display:swap}
+@font-face{font-family:BVP;src:url(font/bvp.woff?v=cf76b0d4) format("woff");font-display:swap}
+@font-face{font-family:BVP;font-weight:700;src:url(font/bvp-bold.woff?v=741fe87e) format("woff");font-display:swap}
 :root{color-scheme:dark;--ink:#140a24;--night:#1d0f3f;--plum:#3a1a6b;--pink:#ff4a92;--gold:#ffc23d;--cyan:#2fd3ea;--blue:#2450c4;--lilac:#bfa5f2;--paper:#fff6e2;--ease:cubic-bezier(.2,.8,.2,1);--sign:Potta,"Arial Black",sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:60px;scrollbar-gutter:stable;background:var(--night)}html.open{overflow:hidden}
@@ -66,7 +66,7 @@ p{margin:0;max-width:52ch}img,svg{display:block;max-width:100%}img{height:auto}a
 .hero{position:relative;overflow:hidden;contain:paint;height:max(740px,min(100vh - 60px,900px));background:#7a2a86}
 .city{position:absolute;inset:0}
 .lay{position:absolute;left:-2%;bottom:56px;width:104%;height:calc(100% - 50px);object-fit:cover;object-position:50% 100%;max-width:none}
-.rail{position:absolute;left:0;right:0;top:58%;height:14px;background:var(--plum);border:solid var(--ink);border-width:4px 0}.rail i{position:absolute;left:0;bottom:calc(100% + 1px);width:708px;height:48px;background:url(img/train.webp) 0 0/100% 100%;animation:goR 17s linear infinite}
+.rail{position:absolute;left:0;right:0;top:58%;height:14px;background:var(--plum);border:solid var(--ink);border-width:4px 0}.rail i{position:absolute;left:0;bottom:calc(100% + 1px);width:708px;height:48px;background:url(img/train.webp?v=7e173e36) 0 0/100% 100%;animation:goR 17s linear infinite}
 .bike{position:absolute;left:0;top:var(--y);width:var(--w);aspect-ratio:330/285;animation:goR var(--t) linear var(--d) infinite}.bike.l{animation-name:goL}.bike.l img{transform:scaleX(-1)}.bike img{width:100%}.bike.st{z-index:5;top:auto;bottom:var(--y)}
 @keyframes goR{from{transform:translate3d(-720px,0,0)}to{transform:translate3d(calc(100vw + 60px),0,0)}}@keyframes goL{from{transform:translate3d(calc(100vw + 60px),0,0)}to{transform:translate3d(-420px,0,0)}}
 .say{position:relative;z-index:8;padding-top:clamp(30px,5vh,56px);pointer-events:none}
@@ -152,26 +152,26 @@ p{margin:0;max-width:52ch}img,svg{display:block;max-width:100%}img{height:auto}a
 <body>
 <div id="veil"></div>
 <a class="skip" href="#me">Skip to the text</a>
-<nav class="nav" aria-label="Main"><div class="in"><a href="#top" aria-label="Tien Lee, back to the city"><img src="img/icon.png" width="128" height="128" alt=""><b style="font-weight:400">Tien Lee</b></a><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button></div>
-<div class="menu" id="menu"><div class="go" id="go"><a class="slab" href="#me">Me</a><a class="slab" href="#peanut-owl">Peanut Owl</a><a class="slab" href="#small-games">Small games</a><a class="slab" href="#day-job">Day job</a><a class="slab" href="#stories">Stories</a><a class="slab" href="#tien-lee-bar">Tien Lee Bar</a><a class="slab" href="#dream">My dream</a></div><img class="me-big" src="img/tien.webp" width="615" height="743" alt="" loading="lazy"></div></nav>
+<nav class="nav" aria-label="Main"><div class="in"><a href="#top" aria-label="Tien Lee, back to the city"><img src="img/icon.png?v=85651f2c" width="128" height="128" alt=""><b style="font-weight:400">Tien Lee</b></a><button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button></div>
+<div class="menu" id="menu"><div class="go" id="go"><a class="slab" href="#me">Me</a><a class="slab" href="#peanut-owl">Peanut Owl</a><a class="slab" href="#small-games">Small games</a><a class="slab" href="#day-job">Day job</a><a class="slab" href="#stories">Stories</a><a class="slab" href="#tien-lee-bar">Tien Lee Bar</a><a class="slab" href="#dream">My dream</a></div><img class="me-big" src="img/tien.webp?v=d0d868ff" width="615" height="743" alt="" loading="lazy"></div></nav>
 
 <header class="hero" id="top">
   <div class="city" id="city">
-    <picture><source media="(max-width:760px)" srcset="img/far-s.webp"><img class="lay far" data-p="-14" src="img/far.webp" alt="" fetchpriority="high"></picture>
+    <picture><source media="(max-width:760px)" srcset="img/far-s.webp?v=961dcff5"><img class="lay far" data-p="-14" src="img/far.webp?v=45ff7168" alt="" fetchpriority="high"></picture>
     <div class="rail" aria-hidden="true"><i></i></div>
-    <b class="bike" style="--y:33%;--w:120px;--t:19s;--d:-6s"><img src="img/fly0.webp" alt=""></b><b class="bike l" style="--y:47%;--w:104px;--t:25s;--d:-16s;--m:34px"><img src="img/fly1.webp" alt=""></b>
-    <picture><source media="(max-width:760px)" srcset="img/near-s.webp"><img class="lay" data-p="-30" src="img/near.webp" alt=""></picture>
-    <a class="screen" data-p="-22" href="#me" aria-label="Me"><span class="tv"><i class="face"><img src="img/tien.webp" width="615" height="743" alt="Tien's icon on a big screen: a cartoon of himself with brown hair and a blue T-shirt"><i class="eye" style="left:26.500%;top:28%"></i><i class="eye" style="left:60.500%;top:29%"></i></i></span></a>
+    <b class="bike" style="--y:33%;--w:120px;--t:19s;--d:-6s"><img src="img/fly0.webp?v=a5ef42a0" alt=""></b><b class="bike l" style="--y:47%;--w:104px;--t:25s;--d:-16s;--m:34px"><img src="img/fly1.webp?v=4c15b1d8" alt=""></b>
+    <picture><source media="(max-width:760px)" srcset="img/near-s.webp?v=66cffeea"><img class="lay" data-p="-30" src="img/near.webp?v=fbe5f703" alt=""></picture>
+    <a class="screen" data-p="-22" href="#me" aria-label="Me"><span class="tv"><i class="face"><img src="img/tien.webp?v=d0d868ff" width="615" height="743" alt="Tien's icon on a big screen: a cartoon of himself with brown hair and a blue T-shirt"><i class="eye" style="left:26.500%;top:28%"></i><i class="eye" style="left:60.500%;top:29%"></i></i></span></a>
     <nav class="street" data-p="-46" aria-label="Buildings in my city">
-      <a class="tw" style="--c:1" href="#small-games" id="tw-small"><div class="b" data-b="small"><img src="img/b-small.webp" srcset="img/b-small-s.webp 440w,img/b-small.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Small games</span></a>
-      <a class="tw hi" style="--c:1" href="#peanut-owl" id="tw-owl"><div class="b" data-b="owl"><img src="img/b-owl.webp" srcset="img/b-owl-s.webp 440w,img/b-owl.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Peanut Owl</span></a>
-      <a class="tw" style="--c:2" href="#stories" id="tw-stories"><div class="b" data-b="stories"><img src="img/b-stories.webp" srcset="img/b-stories-s.webp 440w,img/b-stories.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Stories</span></a>
-      <a class="tw hi" style="--c:2" href="#day-job" id="tw-job"><div class="b" data-b="job"><img src="img/b-job.webp" srcset="img/b-job-s.webp 440w,img/b-job.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Day job</span></a>
-      <a class="tw" style="--c:3" href="#tien-lee-bar" id="tw-bar"><div class="b" data-b="bar"><img src="img/b-bar.webp" srcset="img/b-bar-s.webp 440w,img/b-bar.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Tien Lee Bar</span></a>
-      <a class="tw hi" style="--c:3" href="#dream" id="tw-dream"><div class="b" data-b="dream"><img src="img/b-dream.webp" srcset="img/b-dream-s.webp 440w,img/b-dream.webp 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>My dream</span></a>
+      <a class="tw" style="--c:1" href="#small-games" id="tw-small"><div class="b" data-b="small"><img src="img/b-small.webp?v=6342ccc2" srcset="img/b-small-s.webp?v=bcf54f9b 440w,img/b-small.webp?v=6342ccc2 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Small games</span></a>
+      <a class="tw hi" style="--c:1" href="#peanut-owl" id="tw-owl"><div class="b" data-b="owl"><img src="img/b-owl.webp?v=186a7db9" srcset="img/b-owl-s.webp?v=36aa138c 440w,img/b-owl.webp?v=186a7db9 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Peanut Owl</span></a>
+      <a class="tw" style="--c:2" href="#stories" id="tw-stories"><div class="b" data-b="stories"><img src="img/b-stories.webp?v=a034763d" srcset="img/b-stories-s.webp?v=2da9fe42 440w,img/b-stories.webp?v=a034763d 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Stories</span></a>
+      <a class="tw hi" style="--c:2" href="#day-job" id="tw-job"><div class="b" data-b="job"><img src="img/b-job.webp?v=a884b0b6" srcset="img/b-job-s.webp?v=29e075b5 440w,img/b-job.webp?v=a884b0b6 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Day job</span></a>
+      <a class="tw" style="--c:3" href="#tien-lee-bar" id="tw-bar"><div class="b" data-b="bar"><img src="img/b-bar.webp?v=89f9b7b8" srcset="img/b-bar-s.webp?v=d3f4b8ff 440w,img/b-bar.webp?v=89f9b7b8 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>Tien Lee Bar</span></a>
+      <a class="tw hi" style="--c:3" href="#dream" id="tw-dream"><div class="b" data-b="dream"><img src="img/b-dream.webp?v=442a4363" srcset="img/b-dream-s.webp?v=5f6d892e 440w,img/b-dream.webp?v=442a4363 760w" sizes="(max-width:760px) 34vw,17.5vw" alt=""></div><span>My dream</span></a>
     </nav>
     <div class="road"></div>
-    <b class="bike st l" style="--y:26px;--w:118px;--t:12s;--d:-2s"><img src="img/bike1.webp" alt=""></b><b class="bike st l d" style="--y:26px;--w:118px;--t:16s;--d:-10s"><img src="img/bike0.webp" alt=""></b><b class="bike st" style="--y:-4px;--w:136px;--t:10s;--d:-5s"><img src="img/bike2.webp" alt=""></b><b class="bike st d" style="--y:-4px;--w:136px;--t:14s;--d:-1s"><img src="img/bike0.webp" alt=""></b>
+    <b class="bike st l" style="--y:26px;--w:118px;--t:12s;--d:-2s"><img src="img/bike1.webp?v=ea7e91d4" alt=""></b><b class="bike st l d" style="--y:26px;--w:118px;--t:16s;--d:-10s"><img src="img/bike0.webp?v=f717d3b2" alt=""></b><b class="bike st" style="--y:-4px;--w:136px;--t:10s;--d:-5s"><img src="img/bike2.webp?v=425451bd" alt=""></b><b class="bike st d" style="--y:-4px;--w:136px;--t:14s;--d:-1s"><img src="img/bike0.webp?v=f717d3b2" alt=""></b>
   </div>
   <div class="in say"><h1>Tien Lee</h1><p>I make games</p><p>Pick a building</p></div>
 </header>
@@ -179,13 +179,13 @@ p{margin:0;max-width:52ch}img,svg{display:block;max-width:100%}img{height:auto}a
 <main>
 <section class="s me pad" id="me"><div class="in">
   <div class="hi"><h2>Hi, I'm Tien</h2><p>I'm a game programmer. My day job is at Ubisoft. After work I make my own two games, R for Revenge and Horde Fall.</p></div>
-  <div class="photo"><img src="img/me.webp" width="620" height="660" alt="Tien, with glasses and a black leather jacket, looking to the side" loading="lazy"></div>
+  <div class="photo"><img src="img/me.webp?v=974b917e" width="620" height="660" alt="Tien, with glasses and a black leather jacket, looking to the side" loading="lazy"></div>
   <ol class="years"><li><b>2020</b><span>Wrote scripts for Game Cuc Hay</span></li><li><b>2021</b><span>Made my first small games in Unity</span></li><li><b>2023</b><span>Announced R for Revenge and started writing devlogs</span></li><li><b>2025</b><span>Started making YouTube videos</span></li><li><b>2026</b><span>The Division Resurgence came out with my code in it. R for Revenge got its Steam page, and I started Horde Fall.</span></li></ol>
 </div></section>
 
 <section class="s owl" id="peanut-owl"><div class="in" style="padding-bottom:clamp(64px,8vw,110px)">
-  <div class="top"><img class="peanut" src="img/peanut-owl.webp" width="600" height="478" alt="The Peanut Owl logo" loading="lazy"><div><p class="pre">...and I am the brain behind</p><h2>Peanut Owl</h2></div></div>
-  <div class="rfr"><div class="shots"><img class="pic" src="img/menu.webp" width="800" height="450" alt="R for Revenge main menu: V, an agent with a bird head, looks into a mirror" loading="lazy"><img class="pic" src="img/rfr.webp" width="800" height="450" alt="R for Revenge gameplay: a room seen from above after a fight" loading="lazy"></div>
+  <div class="top"><img class="peanut" src="img/peanut-owl.webp?v=bb8487df" width="600" height="478" alt="The Peanut Owl logo" loading="lazy"><div><p class="pre">...and I am the brain behind</p><h2>Peanut Owl</h2></div></div>
+  <div class="rfr"><div class="shots"><img class="pic" src="img/menu.webp?v=d77fad86" width="800" height="450" alt="R for Revenge main menu: V, an agent with a bird head, looks into a mirror" loading="lazy"><img class="pic" src="img/rfr.webp?v=d613fcfa" width="800" height="450" alt="R for Revenge gameplay: a room seen from above after a fight" loading="lazy"></div>
   <div><h3>R for Revenge</h3><p>Bloody top-down shooter with skills. You play as V or Selena. Selena throws a boomerang that goes through walls, hits people, and comes back to her.</p><a class="slab" href="https://store.steampowered.com/app/2976590/" target="_blank" rel="noopener">See it on Steam</a></div></div>
   <div class="horde"><h3>Horde Fall</h3><p>Third-person shooter with a lot of zombies. Still early, so no screenshots yet.</p></div>
 </div></section>
@@ -193,32 +193,32 @@ p{margin:0;max-width:52ch}img,svg{display:block;max-width:100%}img{height:auto}a
 <section class="s small pad" id="small-games"><div class="in">
   <p class="pre">I also make some</p><h2>Small games</h2>
   <ul class="wall">
-    <li class="a"><a href="https://tienle.itch.io/red-hood" target="_blank" rel="noopener"><img class="pic" src="img/redhood.webp" width="800" height="450" alt="" loading="lazy"><h3>Red Hood</h3><p>2D pixel metroidvania</p></a></li>
-    <li class="b_"><a href="https://tienle.itch.io/too-hot-to-handle" target="_blank" rel="noopener"><img class="pic" src="img/toohot.webp" width="800" height="450" alt="" loading="lazy"><h3>Too Hot To Handle</h3><p>Pixel platformer inspired by Celeste</p></a></li>
-    <li class="c"><a href="https://darealtienlee.wixsite.com/tienleebase/copy-of-onora-twisted-blade" target="_blank" rel="noopener"><img class="pic" src="img/townbreak.webp" width="800" height="450" alt="" loading="lazy"><h3>Town Break</h3><p>A monster is about to destroy the whole city</p></a></li>
-    <li class="d_"><a href="https://darealtienlee.wixsite.com/tienleebase/onora-twisted-blade" target="_blank" rel="noopener"><img class="pic" src="img/onora.webp" width="800" height="450" alt="" loading="lazy"><h3>Onora: Twisted Blade</h3><p>Medieval adventure inspired by Sekiro</p></a></li>
-    <li class="e"><a href="https://tienle.itch.io/squishy-squid" target="_blank" rel="noopener"><img class="pic" src="img/squid.webp" width="800" height="450" alt="" loading="lazy"><h3>Squishy Squid</h3><p>My Flappy Bird</p></a></li>
+    <li class="a"><a href="https://tienle.itch.io/red-hood" target="_blank" rel="noopener"><img class="pic" src="img/redhood.webp?v=bf6cdc10" width="800" height="450" alt="" loading="lazy"><h3>Red Hood</h3><p>2D pixel metroidvania</p></a></li>
+    <li class="b_"><a href="https://tienle.itch.io/too-hot-to-handle" target="_blank" rel="noopener"><img class="pic" src="img/toohot.webp?v=9d8a49d8" width="800" height="450" alt="" loading="lazy"><h3>Too Hot To Handle</h3><p>Pixel platformer inspired by Celeste</p></a></li>
+    <li class="c"><a href="https://darealtienlee.wixsite.com/tienleebase/copy-of-onora-twisted-blade" target="_blank" rel="noopener"><img class="pic" src="img/townbreak.webp?v=260a2def" width="800" height="450" alt="" loading="lazy"><h3>Town Break</h3><p>A monster is about to destroy the whole city</p></a></li>
+    <li class="d_"><a href="https://darealtienlee.wixsite.com/tienleebase/onora-twisted-blade" target="_blank" rel="noopener"><img class="pic" src="img/onora.webp?v=653f541b" width="800" height="450" alt="" loading="lazy"><h3>Onora: Twisted Blade</h3><p>Medieval adventure inspired by Sekiro</p></a></li>
+    <li class="e"><a href="https://tienle.itch.io/squishy-squid" target="_blank" rel="noopener"><img class="pic" src="img/squid.webp?v=033b2cf9" width="800" height="450" alt="" loading="lazy"><h3>Squishy Squid</h3><p>My Flappy Bird</p></a></li>
   </ul>
   <p class="also">There's also <a href="https://tienle.itch.io/magician-intern" target="_blank" rel="noopener">Magician Intern</a>, a card game that plays in your browser.</p>
 </div></section>
 
 <div class="two">
-<section class="s job pad" id="day-job"><h2>Day job</h2><p>Game programmer at Ubisoft. I worked on gameplay and UI for The Division Resurgence.</p><p>I also work on UNO. Yes, the card game. You know UNO, right?</p><p>Unity and C#, Unreal and C++, Lua, Perforce. For my own games also Blender, Photoshop and Premiere.</p><a class="slab" href="https://www.dropbox.com/scl/fi/j0cbogj44pzyf9at8am0e/TienNguyenLeResume-1.pdf?rlkey=a0q5zmr0v0r54ao2xzjlnm2rz&amp;dl=0" target="_blank" rel="noopener">My CV</a><div class="b" data-b="job"><img src="img/b-job.webp" srcset="img/b-job-s.webp 440w,img/b-job.webp 760w" sizes="(max-width:760px) 10px,24vw" alt="" loading="lazy"></div></section>
+<section class="s job pad" id="day-job"><h2>Day job</h2><p>Game programmer at Ubisoft. I worked on gameplay and UI for The Division Resurgence.</p><p>I also work on UNO. Yes, the card game. You know UNO, right?</p><p>Unity and C#, Unreal and C++, Lua, Perforce. For my own games also Blender, Photoshop and Premiere.</p><a class="slab" href="https://www.dropbox.com/scl/fi/j0cbogj44pzyf9at8am0e/TienNguyenLeResume-1.pdf?rlkey=a0q5zmr0v0r54ao2xzjlnm2rz&amp;dl=0" target="_blank" rel="noopener">My CV</a><div class="b" data-b="job"><img src="img/b-job.webp?v=a884b0b6" srcset="img/b-job-s.webp?v=29e075b5 440w,img/b-job.webp?v=a884b0b6 760w" sizes="(max-width:760px) 10px,24vw" alt="" loading="lazy"></div></section>
 <section class="s sto pad" id="stories"><h2>Stories</h2><p>Don't you want to know more about who I am?</p>
-  <div class="vids"><a href="https://www.youtube.com/watch?v=fyJ8XoNpzkY" target="_blank" rel="noopener"><span class="shot"><img class="pic" src="img/vid1.webp" width="640" height="360" alt="" loading="lazy"></span><b>I Made Hotline Miami but with 200 Years of Riot Balance</b><small>Watch on YouTube, 6:07</small></a><a href="https://www.youtube.com/watch?v=7O8shIEjTLQ" target="_blank" rel="noopener"><span class="shot"><img class="pic" src="img/vid2.webp" width="720" height="405" alt="" loading="lazy"></span><b>I tried programming smart AI for a game, and it was a disaster</b><small>Watch on YouTube, 7:07</small></a></div>
+  <div class="vids"><a href="https://www.youtube.com/watch?v=fyJ8XoNpzkY" target="_blank" rel="noopener"><span class="shot"><img class="pic" src="img/vid1.webp?v=18f1a5b0" width="640" height="360" alt="" loading="lazy"></span><b>I Made Hotline Miami but with 200 Years of Riot Balance</b><small>Watch on YouTube, 6:07</small></a><a href="https://www.youtube.com/watch?v=7O8shIEjTLQ" target="_blank" rel="noopener"><span class="shot"><img class="pic" src="img/vid2.webp?v=9380d098" width="720" height="405" alt="" loading="lazy"></span><b>I tried programming smart AI for a game, and it was a disaster</b><small>Watch on YouTube, 7:07</small></a></div>
   <ul class="posts"><li><a href="https://tienleeishere.blogspot.com/2024/06/may-2024-devlog-r-for-revenge.html" target="_blank" rel="noopener">May 2024 Devlog<time>June 2024</time></a></li><li><a href="https://tienleeishere.blogspot.com/2024/01/devlog-double-trouble-ability.html" target="_blank" rel="noopener">Double Trouble Ability<time>January 2024</time></a></li><li><a href="https://tienleeishere.blogspot.com/2024/01/dev-log-stun-enemy-by-throw-weapons.html" target="_blank" rel="noopener">Stun enemy by throw weapons 🎾<time>January 2024</time></a></li><li><a href="https://tienleeishere.blogspot.com/2023/11/devlog-slowing-down-time-in-crisis.html" target="_blank" rel="noopener">Slowing Down Time in crisis ⌛<time>November 2023</time></a></li><li><a href="https://tienleeishere.blogspot.com/2023/11/how-i-make-ai-find-players-last-location.html" target="_blank" rel="noopener">How I make AI find the player's last location<time>November 2023</time></a></li><li><a href="https://tienleeishere.blogspot.com/2023/11/dev-log-bloody-deaths-in-r-for-revenge.html" target="_blank" rel="noopener">Bloody deaths in R for Revenge<time>November 2023</time></a></li></ul><a class="slab" href="https://tienleeishere.blogspot.com/" target="_blank" rel="noopener">All devlogs</a> <a class="slab" href="https://www.youtube.com/@tienlee2222" target="_blank" rel="noopener">My YouTube</a></section>
 </div>
 
-<section class="s bar" id="tien-lee-bar"><div class="in"><div class="inn"><div class="b" data-b="bar"><img src="img/b-bar.webp" srcset="img/b-bar-s.webp 440w,img/b-bar.webp 760w" sizes="(max-width:760px) 150px,38vw" alt="A small bar with a big glass of beer on the roof. The sign says Tien Lee Bar." loading="lazy"></div></div>
+<section class="s bar" id="tien-lee-bar"><div class="in"><div class="inn"><div class="b" data-b="bar"><img src="img/b-bar.webp?v=89f9b7b8" srcset="img/b-bar-s.webp?v=d3f4b8ff 440w,img/b-bar.webp?v=89f9b7b8 760w" sizes="(max-width:760px) 150px,38vw" alt="A small bar with a big glass of beer on the roof. The sign says Tien Lee Bar." loading="lazy"></div></div>
   <div class="txt"><h2>Tien&nbsp;Lee Bar</h2><p>That's my Discord server. If you want to talk about games, come in and talk to me.</p><a class="slab" href="https://discord.gg/pn2sKAGBPy" target="_blank" rel="noopener">Join my Discord</a></div></div></section>
 
 <section class="s dream" id="dream"><div class="in"><div class="txt"><h2>My dream</h2><blockquote class="big">It's a city of dreams<br>And I'm a big dreamer.</blockquote><p>More links for us to meet:</p>
   <p class="say-hi"><a class="mail" id="mail" href="mailto:nguyenletien21052002@gmail.com">nguyenletien21052002@gmail.com</a><button class="slab copy" id="copy" type="button">Copy email</button></p>
   <ul class="links"><li><a href="https://www.youtube.com/@tienlee2222" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://tienle.itch.io" target="_blank" rel="noopener">itch.io</a></li><li><a href="https://github.com/TienLee2" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/ti%E1%BA%BFn-nguy%E1%BB%85n-886189285" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://twitter.com/TienLee61105102" target="_blank" rel="noopener">X</a></li><li><a href="https://www.facebook.com/daRealTienLee" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://buymeacoffee.com/darealtienlee" target="_blank" rel="noopener">Buy me a coffee</a></li></ul></div>
-  <div class="crane"><div class="b" data-b="dream"><img src="img/b-dream.webp" srcset="img/b-dream-s.webp 440w,img/b-dream.webp 760w" sizes="(max-width:760px) 150px,34vw" alt="A tall tower that is still being built, with a crane on top" loading="lazy"></div></div>
+  <div class="crane"><div class="b" data-b="dream"><img src="img/b-dream.webp?v=442a4363" srcset="img/b-dream-s.webp?v=5f6d892e 440w,img/b-dream.webp?v=442a4363 760w" sizes="(max-width:760px) 150px,34vw" alt="A tall tower that is still being built, with a crane on top" loading="lazy"></div></div>
 </div></section>
 </main>
-<footer class="end"><picture><source media="(max-width:760px)" srcset="img/far-s.webp"><img class="lay far" src="img/far.webp" alt="" loading="lazy"></picture><picture><source media="(max-width:760px)" srcset="img/near-s.webp"><img class="lay" src="img/near.webp" alt="" loading="lazy"></picture><div class="him"><i class="face"><img src="img/tien.webp" width="615" height="743" alt="" loading="lazy"><i class="eye" style="left:26.500%;top:28%"></i><i class="eye" style="left:60.500%;top:29%"></i></i></div><div class="roof"><a href="#top">Back to the city</a><span>© 2026 Tien Lee</span></div></footer>
-<script src="city.js"></script>
+<footer class="end"><picture><source media="(max-width:760px)" srcset="img/far-s.webp?v=961dcff5"><img class="lay far" src="img/far.webp?v=45ff7168" alt="" loading="lazy"></picture><picture><source media="(max-width:760px)" srcset="img/near-s.webp?v=66cffeea"><img class="lay" src="img/near.webp?v=fbe5f703" alt="" loading="lazy"></picture><div class="him"><i class="face"><img src="img/tien.webp?v=d0d868ff" width="615" height="743" alt="" loading="lazy"><i class="eye" style="left:26.500%;top:28%"></i><i class="eye" style="left:60.500%;top:29%"></i></i></div><div class="roof"><a href="#top">Back to the city</a><span>© 2026 Tien Lee</span></div></footer>
+<script src="city.js?v=6566c9fd"></script>
 </body>
 </html>
