@@ -2,18 +2,17 @@
 // ---- the living city: small parts over each building picture, moved by CSS only ----
 const $ = i => document.getElementById(i), calm = matchMedia('(prefers-reduced-motion:reduce)').matches, mouse = matchMedia('(hover:hover) and (pointer:fine)').matches;
 document.documentElement.classList.add('js');
-const H = {small: 470, owl: 640, stories: 620, job: 780, love: 560, dream: 1080};
+const H = {small: 470, owl: 640, stories: 620, job: 780, bar: 560, dream: 1080};
 // p(building, x, y, width, height, class, drawing, extra style): numbers use the building's own 300-wide drawing
 const at = (k, x, y, w) => `left:${x / 3}%;top:${y / H[k] * 100}%;width:${w / 3}%;`;
 const p = (k, x, y, w, h, c, d, st = '') => `<svg class="p ${c}" style="${at(k, x, y, w)}${st}" viewBox="${x} ${y} ${w} ${h}">${d}</svg>`;
-const reel = x => p('love', x - 13, 288, 26, 26, 'spin', `<circle cx="${x}" cy="301" r="13" fill="#fff"/><path stroke="#0a0620" stroke-width="4" d="M${x} 290v22M${x - 9.5} 295.500l19 11M${x - 9.5} 306.500l19-11"/><circle cx="${x}" cy="301" r="4" fill="#0a0620"/>`);
 const PARTS = {
   owl: () => `<img class="p peanut" style="${at('owl', -32, -15, 364)}" src="img/peanut-owl.webp" width="728" height="578" alt="">`,
   small: () => p('small', 120, 16, 60, 112, 'stick', '<path stroke="#140a24" stroke-width="21" stroke-linecap="round" d="M150 120V62"/><path stroke="#d8d0ff" stroke-width="11" d="M150 124V62"/><circle cx="150" cy="44" r="25" fill="#ff4a92" stroke="#140a24" stroke-width="6"/><circle cx="141" cy="35" r="8" fill="#ffd0e4"/>')
     + p('small', 34, 258, 232, 68, '', '<path fill="#19e3ff" d="M38 280h4v18h-4zM98 288h4v18h-4z"/><path fill="#19e3ff" opacity=".35" d="M69 262h2v60h-2z"/><path fill="#ff2e88" d="M126 268h10v8h-10zM145 268h10v8h-10zM164 268h10v8h-10z"/><path fill="#7dffb0" d="M196 312h68v3h-68z"/><path fill="#ff9d3c" d="M238 300h10v12h-10z"/>'),
   stories: () => ['menu', 'red1', 'rfr2', 'town1'].map((f, i) => `<img class="p film ${i ? '' : 'a'}" style="${at('stories', 44, 160, 212)}aspect-ratio:212/130;animation-delay:${i * 4}s" src="img/t-${f}.webp" alt="">`).join(''),
   job: () => p('job', 143.5, 672, 13, 28, 'lift', '<rect x="143.500" y="672" width="13" height="28" rx="2" fill="#fff6c8"/>'),
-  love: big => reel(113) + reel(187) + [133, 142, 151, 160].slice(0, big ? 4 : 2).map((x, i) => p('love', big ? x : x + 9, 289, 6, 24, 'eq', `<path fill="#19e3ff" d="M${big ? x : x + 9} 289h6v24h-6z"/>`, `animation-delay:-${i * .27}s`)).join(''),
+  bar: () => [[118, 0], [136, 1.1], [160, .5], [176, 1.7]].map(([x, d]) => p('bar', x - 4, 160, 8, 8, 'bub', `<circle cx="${x}" cy="164" r="4" fill="#fff6e2"/>`, `animation-delay:-${d}s`)).join(''),
   dream: () => p('dream', 105, 84, 100, 100, '', '<path fill="#ffc23d" stroke="#140a24" stroke-width="7" stroke-linejoin="round" d="M155 86l12 36 38 12-38 12-12 36-12-36-38-12 38-12z"/>') + p('dream', 252, 228, 44, 120, 'hook', '<path stroke="#d9cdf5" stroke-width="2" d="M272 228v96"/><path fill="#ff4a92" stroke="#140a24" stroke-width="6" stroke-linejoin="round" d="M256 324h32v20h-32z"/>'),
 };
 document.querySelectorAll('.b').forEach(b => b.insertAdjacentHTML('beforeend', PARTS[b.dataset.b](!b.closest('.tw'))));
